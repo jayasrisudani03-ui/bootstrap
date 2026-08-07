@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* TOP HEADER */
+        .header {
+            height: 65px;
+            border-bottom: 1px solid #ddd;
+            display: flex;
+            align-items: center;
+            position: relative;
+        }
+
+        /* BOOTSTRAP LOGO */
+        .logo {
+            position: absolute;
+            left: 20px;
+            top: 12px;
+            width: 35px;
+            height: 35px;
+            background-color: #212529;
+            color: white;
+            border-radius: 7px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 25px;
+            font-weight: bold;
+            font-family: Georgia, serif;
+        }
+
+        /* TOP MENU */
+        .menu {
+            margin: auto;
+        }
+
+        .menu a {
+            text-decoration: none;
+            color: #315b91;
+            margin: 0 10px;
+        }
+
+        /* LOGIN BUTTONS */
+        .top-buttons {
+            position: absolute;
+            right: 15px;
+        }
+
+        .top-buttons button {
+            padding: 8px 14px;
+            margin-left: 5px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            background-color: white;
+            color: #555;
+        }
+
+        .top-buttons .signup {
+            background-color: #0d6efd;
+            color: white;
+        }
+
+        /* BLACK NAVBAR */
+        .navbar {
+            height: 55px;
+            background-color: #000;
+            display: flex;
+            align-items: center;
+            padding: 0 12px;
+        }
+
+        .navbar .brand {
+            color: white;
+            font-size: 18px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        /* SEARCH AT RIGHT CORNER */
+        .search {
+            margin-left: auto;
+        }
+
+        .search input {
+            width: 120px;
+            height: 30px;
+            padding-left: 10px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        /* SIGN UP FORM */
+        .form-box {
+            width: 520px;
+            margin: 90px auto;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 5px;
+        }
+
+        .form-box input[type="text"],
+        .form-box input[type="email"],
+        .form-box input[type="password"] {
+            width: 100%;
+            height: 38px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        .terms {
+            margin-top: 15px;
+        }
+
+        .terms a {
+            color: #315b91;
+        }
+
+        .signup-btn {
+            margin-top: 18px;
+            padding: 9px 16px;
+            background-color: #0d6efd;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .member {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .member a {
+            color: #315b91;
+        }
+
+        /* FOOTER */
+        footer {
+            border-top: 1px solid #ddd;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- TOP HEADER -->
+    <div class="header">
+
+        <!-- BOOTSTRAP LOGO -->
+        <div class="logo">B</div>
+
+        <!-- MENU -->
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">Features</a>
+            <a href="#">Pricing</a>
+            <a href="#">FAQs</a>
+            <a href="#">About</a>
+        </div>
+
+        <!-- LOGIN / SIGN UP -->
+        <div class="top-buttons">
+            <button>Login</button>
+            <button class="signup">Sign-up</button>
+        </div>
+
+    </div>
+
+
+    <!-- BLACK NAVBAR -->
+    <div class="navbar">
+
+        <span class="brand">Always expand</span>
+
+        <a href="#">Home</a>
+        <a href="#">Link</a>
+
+        <!-- SEARCH -->
+        <div class="search">
+            <input type="text" placeholder="Search">
+        </div>
+
+    </div>
+
+
+    <!-- SIGN UP FORM -->
+    <div class="form-box">
+
+        <h1>Sign Up</h1>
+
+        <form>
+
+            <label>User Name</label>
+            <input type="text">
+
+            <label>Email address</label>
+            <input type="email">
+
+            <label>Password</label>
+            <input type="password">
+
+            <label>Confirm Password</label>
+            <input type="password">
+
+            <div class="terms">
+                <input type="checkbox" checked>
+                I Agree all
+                <a href="#">Terms & Conditions</a>
+            </div>
+
+            <button class="signup-btn">Sign Up</button>
+
+        </form>
+
+        <div class="member">
+            Already a member?
+            <a href="#">Sign In</a>
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <b> B </b> © 2023 Company, Inc
+    </footer>
+
+</body>
+</html>

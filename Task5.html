@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Table Details</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        /* Top Navbar */
+        .navbar {
+            height: 55px;
+            background-color: white;
+            display: flex;
+            align-items: center;
+            padding: 0 20px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .logo {
+            background-color: #222;
+            color: white;
+            font-weight: bold;
+            padding: 5px 9px;
+            border-radius: 4px;
+            font-size: 20px;
+        }
+
+        .navlinks {
+            margin-left: auto;
+        }
+
+        .navlinks a {
+            text-decoration: none;
+            color: #555;
+            margin: 0 10px;
+            font-size: 14px;
+        }
+
+        /* Black bar */
+        .blackbar {
+            height: 48px;
+            background-color: #151515;
+            color: white;
+            display: flex;
+            align-items: center;
+            padding: 0 15px;
+        }
+
+        .blackbar a {
+            color: white;
+            text-decoration: none;
+            margin-right: 25px;
+        }
+
+        /* Search box */
+        .search {
+            margin-left: auto;
+        }
+
+        .search input {
+            width: 165px;
+            height: 32px;
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #aaa;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 220px;
+            position: absolute;
+            left: 0;
+            top: 103px;
+            bottom: 0;
+            background-color: white;
+            padding: 15px;
+            border-right: 1px solid #ddd;
+        }
+
+        .sidebar h2 {
+            margin-top: 0;
+            font-size: 20px;
+        }
+
+        .menu {
+            list-style: none;
+            padding: 0;
+        }
+
+        .menu li {
+            padding: 12px;
+            margin: 4px 0;
+            border-radius: 5px;
+        }
+
+        .menu li:first-child {
+            background-color: #0d6efd;
+            color: white;
+        }
+
+        .menu li:hover {
+            background-color: #ddd;
+        }
+
+        /* Main content */
+        .content {
+            margin-left: 220px;
+            padding: 15px 30px;
+        }
+
+        .content h1 {
+            font-size: 25px;
+            margin-top: 0;
+        }
+
+        .table-box {
+            background-color: white;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .table-title {
+            color: #174f9c;
+            margin-bottom: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+            font-size: 14px;
+        }
+
+        th {
+            font-weight: bold;
+            background-color: #fafafa;
+        }
+
+        .delete {
+            background-color: #9d1c1c;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .delete:hover {
+            background-color: #700000;
+        }
+
+        /* Footer */
+        footer {
+            margin-left: 220px;
+            padding: 25px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Navbar -->
+    <div class="navbar">
+        <div class="logo">B</div>
+
+        <div class="navlinks">
+            <a href="#">Home</a>
+            <a href="#">Features</a>
+            <a href="#">Pricing</a>
+            <a href="#">FAQs</a>
+            <a href="#">About</a>
+        </div>
+    </div>
+
+    <!-- Black Bar -->
+    <div class="blackbar">
+        <a href="#">Always expand</a>
+        <a href="#">Home</a>
+        <a href="#">Link</a>
+
+        <div class="search">
+            <input type="text" placeholder="Search">
+        </div>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+        <h2>
+            <span class="logo">B</span>
+            Sidebar
+        </h2>
+
+        <ul class="menu">
+            <li>⌂ &nbsp; Home</li>
+            <li>◉ &nbsp; Dashboard</li>
+            <li>▦ &nbsp; Orders</li>
+            <li>▦ &nbsp; Products</li>
+            <li>● &nbsp; Customers</li>
+        </ul>
+
+        <hr>
+
+        <b>● &nbsp; Account⌄</b>
+
+    </div>
+
+    <!-- Main Content -->
+    <div class="content">
+
+        <h1>Table Details</h1>
+
+        <div class="table-box">
+
+            <div class="table-title">
+                User login Details
+            </div>
+
+            <table>
+
+                <tr>
+                    <th>User Id</th>
+                    <th>User Name</th>
+                    <th>Email</th>
+                    <th>Mobile</th>
+                    <th>Address</th>
+                    <th>Password</th>
+                    <th>Delete</th>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>Rajesh</td>
+                    <td>r@gmail.com</td>
+                    <td>1234567890</td>
+                    <td>pritam nagar</td>
+                    <td>123</td>
+                    <td><button class="delete">Delete</button></td>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>Rajesh</td>
+                    <td>r@gmail.com</td>
+                    <td>1234567890</td>
+                    <td>pritam nagar</td>
+                    <td>123</td>
+                    <td><button class="delete">Delete</button></td>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>Rajesh</td>
+                    <td>r@gmail.com</td>
+                    <td>1234567890</td>
+                    <td>pritam nagar</td>
+                    <td>123</td>
+                    <td><button class="delete">Delete</button></td>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>Rajesh</td>
+                    <td>r@gmail.com</td>
+                    <td>1234567890</td>
+                    <td>pritam nagar</td>
+                    <td>123</td>
+                    <td><button class="delete">Delete</button></td>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>Rajesh</td>
+                    <td>r@gmail.com</td>
+                    <td>1234567890</td>
+                    <td>pritam nagar</td>
+                    <td>123</td>
+                    <td><button class="delete">Delete</button></td>
+                </tr>
+
+                <tr>
+                    <th>User Id</th>
+                    <th>User Name</th>
+                    <th>Email</th>
+                    <th>Mobile</th>
+                    <th>Address</th>
+                    <th>Password</th>
+                    <th>Delete</th>
+                </tr>
+
+            </table>
+
+        </div>
+    </div>
+
+    <footer>
+        © 2023 Company, Inc
+    </footer>
+
+</body>
+</html>
